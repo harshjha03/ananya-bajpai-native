@@ -42,7 +42,7 @@ export default function Home() {
             </div>
 
             <button
-              onClick={() => setIsNavVisible(\!isNavVisible)}
+              onClick={() => setIsNavVisible(!isNavVisible)}
               className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-[30px] py-3 rounded-full font-sans font-normal text-sm cursor-pointer transition-all duration-300 ease-out hover:bg-white/20 hover:border-white/30 hover:scale-105 shadow-[0_4px_30px_rgba(0,0,0,0.1)]"
             >
               {isNavVisible ? 'Close' : 'Explore'}
